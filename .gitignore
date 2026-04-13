@@ -8,6 +8,7 @@
 !nutrient_map.json
 !sample_map_100.json
 !sample_nutrient_map_100.json
+!eval_50q.json
 FoodData_Central_*.json
 
 # Large TTL files

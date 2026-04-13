@@ -8,6 +8,7 @@ Usage:
 
 import os
 import logging
+import httpx
 from config import (
     LLM_PROVIDER, OPENAI_API_KEY, ANTHROPIC_API_KEY,
     OPENAI_MODEL_FAST, OPENAI_MODEL_STRONG,
@@ -75,7 +76,7 @@ def _chat_anthropic(system_prompt, user_prompt, strong, max_tokens, temperature)
         raise ValueError(
             "ANTHROPIC_API_KEY not set. Add it to your .env file or environment."
         )
-    client = anthropic.Anthropic(api_key=key, timeout=60.0)
+    client = anthropic.Anthropic(api_key=key, timeout=httpx.Timeout(45.0, connect=10.0))
     model = ANTHROPIC_MODEL_STRONG if strong else ANTHROPIC_MODEL_FAST
     logger.debug("Anthropic %s — prompt len %d", model, len(user_prompt))
     resp = client.messages.create(

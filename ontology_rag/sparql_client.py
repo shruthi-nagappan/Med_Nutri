@@ -73,7 +73,7 @@ def _ensure_client():
         _init_rdflib()
 
 
-def execute_sparql(query: str, timeout: int = 30) -> list[dict]:
+def execute_sparql(query: str, timeout: int = 20) -> list[dict]:
     """
     Execute a SPARQL SELECT query and return rows as a list of dicts.
     Handles both Virtuoso (remote) and rdflib (local) backends transparently.

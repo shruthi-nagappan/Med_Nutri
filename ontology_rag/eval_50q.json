@@ -1,0 +1,252 @@
+[
+  {
+    "id": "S01", "category": "simple",
+    "question": "How much protein is in chicken breast per serving?",
+    "ground_truth": "Chicken breast products contain roughly 12–23g protein per serving. Grilled/plain versions have ~20–23g; breaded versions have ~12–16g."
+  },
+  {
+    "id": "S02", "category": "simple",
+    "question": "What is the calorie content of whole milk per serving?",
+    "ground_truth": "Whole milk contains approximately 140–160 kcal per 8 fl oz (240 mL) serving."
+  },
+  {
+    "id": "S03", "category": "simple",
+    "question": "How much sodium is in potato chips per serving?",
+    "ground_truth": "Potato chips typically contain 100–200 mg sodium per 1 oz (28g) serving, varying by brand and flavor."
+  },
+  {
+    "id": "S04", "category": "simple",
+    "question": "What is the sugar content of Coca-Cola per serving?",
+    "ground_truth": "A 12 fl oz (355 mL) can of Coca-Cola contains approximately 39g of sugar."
+  },
+  {
+    "id": "S05", "category": "simple",
+    "question": "How much fat is in cheddar cheese per serving?",
+    "ground_truth": "Cheddar cheese contains approximately 9–10g of total fat per 1 oz (28g) serving, of which ~6g is saturated fat."
+  },
+  {
+    "id": "S06", "category": "simple",
+    "question": "What is the fiber content of whole wheat bread per slice?",
+    "ground_truth": "Whole wheat bread contains approximately 2–3g of dietary fiber per slice (28–30g)."
+  },
+  {
+    "id": "S07", "category": "simple",
+    "question": "How much calcium is in Greek yogurt per serving?",
+    "ground_truth": "Greek yogurt contains approximately 150–200 mg calcium per 5–6 oz serving."
+  },
+  {
+    "id": "S08", "category": "simple",
+    "question": "What is the iron content of Cheerios cereal per serving?",
+    "ground_truth": "Cheerios contain approximately 10–18 mg iron per 1 cup serving (often 45–100% DV depending on variety)."
+  },
+  {
+    "id": "S09", "category": "simple",
+    "question": "How many calories are in a tablespoon of olive oil?",
+    "ground_truth": "One tablespoon (14g) of olive oil contains approximately 120 kcal and 14g of fat."
+  },
+  {
+    "id": "S10", "category": "simple",
+    "question": "How much vitamin C is in orange juice per serving?",
+    "ground_truth": "Orange juice contains approximately 60–120 mg vitamin C per 8 fl oz serving, often meeting or exceeding 100% DV."
+  },
+  {
+    "id": "S11", "category": "simple",
+    "question": "What is the potassium content of a banana?",
+    "ground_truth": "A medium banana contains approximately 400–450 mg of potassium."
+  },
+  {
+    "id": "S12", "category": "simple",
+    "question": "How much cholesterol is in an egg?",
+    "ground_truth": "One large egg contains approximately 185–215 mg of dietary cholesterol, mostly in the yolk."
+  },
+  {
+    "id": "S13", "category": "simple",
+    "question": "How much protein is in a cup of cooked lentils?",
+    "ground_truth": "One cup of cooked lentils contains approximately 18g of protein."
+  },
+  {
+    "id": "S14", "category": "simple",
+    "question": "What is the carbohydrate content of white rice per serving?",
+    "ground_truth": "One cup of cooked white rice contains approximately 45g of carbohydrates."
+  },
+  {
+    "id": "S15", "category": "simple",
+    "question": "How much saturated fat is in butter per tablespoon?",
+    "ground_truth": "One tablespoon (14g) of butter contains approximately 7g of saturated fat and 11g total fat."
+  },
+  {
+    "id": "S16", "category": "simple",
+    "question": "What is the sodium content of soy sauce per teaspoon?",
+    "ground_truth": "One teaspoon of regular soy sauce contains approximately 300–350 mg of sodium."
+  },
+  {
+    "id": "S17", "category": "simple",
+    "question": "How much zinc is in beef per serving?",
+    "ground_truth": "A 3 oz serving of beef contains approximately 5–7 mg of zinc, meeting 45–65% of the daily value."
+  },
+  {
+    "id": "S18", "category": "simple",
+    "question": "What is the calorie count of peanut butter per tablespoon?",
+    "ground_truth": "One tablespoon (16g) of peanut butter contains approximately 95–100 kcal and 8g fat."
+  },
+  {
+    "id": "S19", "category": "simple",
+    "question": "How much magnesium is in almonds per serving?",
+    "ground_truth": "A 1 oz (28g) serving of almonds contains approximately 75–80 mg of magnesium."
+  },
+  {
+    "id": "S20", "category": "simple",
+    "question": "What is the vitamin D content of salmon per serving?",
+    "ground_truth": "A 3 oz serving of cooked salmon contains approximately 450–600 IU (11–15 mcg) of vitamin D."
+  },
+  {
+    "id": "M01", "category": "multi_condition",
+    "question": "Which foods have more than 20g of protein and less than 5g of fat per serving?",
+    "ground_truth": "High-protein, low-fat foods include grilled chicken breast (~23g protein, 3g fat), turkey breast, white fish, non-fat Greek yogurt, and some protein supplements."
+  },
+  {
+    "id": "M02", "category": "multi_condition",
+    "question": "Which foods have fewer than 100 calories and more than 3g of fiber per serving?",
+    "ground_truth": "Low-calorie, high-fiber foods include leafy greens, raw vegetables like broccoli and carrots, berries, and certain high-fiber crackers."
+  },
+  {
+    "id": "M03", "category": "multi_condition",
+    "question": "Which breakfast cereals have more than 5g of protein and are made by Kellogg's?",
+    "ground_truth": "Kellogg's high-protein cereals include Special K Protein, Kashi cereals, and some fortified varieties with 6–10g protein per serving."
+  },
+  {
+    "id": "M04", "category": "multi_condition",
+    "question": "Which snack foods have more than 10g of fat and less than 200 mg of sodium per serving?",
+    "ground_truth": "High-fat, low-sodium snacks include nuts (almonds, walnuts, macadamia), seeds, and certain dark chocolates."
+  },
+  {
+    "id": "M05", "category": "multi_condition",
+    "question": "Which beverages have more than 50mg of calcium and less than 50 calories per serving?",
+    "ground_truth": "Low-calorie, calcium-rich beverages include skim milk, unsweetened almond milk (fortified), and some calcium-fortified waters."
+  },
+  {
+    "id": "M06", "category": "multi_condition",
+    "question": "Which breads have less than 80 calories and at least 2g of fiber per slice?",
+    "ground_truth": "Low-calorie, fiber-containing breads include whole grain light bread, thin-sliced whole wheat, and high-fiber sandwich thins."
+  },
+  {
+    "id": "M07", "category": "multi_condition",
+    "question": "Which Campbell's soups have less than 500mg of sodium per serving?",
+    "ground_truth": "Campbell's lower-sodium soups include their Healthy Request and Low Sodium product lines with 140–480mg sodium per serving."
+  },
+  {
+    "id": "M08", "category": "multi_condition",
+    "question": "Which yogurt products have more than 10g of protein and less than 15g of sugar per serving?",
+    "ground_truth": "High-protein, lower-sugar yogurts include plain Greek yogurt (Chobani, Fage) with ~17g protein and 6–9g sugar per 5.3 oz serving."
+  },
+  {
+    "id": "M09", "category": "multi_condition",
+    "question": "Which frozen meals have more than 15g of protein and less than 600 mg of sodium?",
+    "ground_truth": "Lower-sodium, high-protein frozen meals include Healthy Choice, Amy's, and some Lean Cuisine varieties."
+  },
+  {
+    "id": "M10", "category": "multi_condition",
+    "question": "Which nuts or seeds have more than 5g of protein and more than 3g of fiber per ounce?",
+    "ground_truth": "High-protein, high-fiber nuts/seeds per oz include almonds (~6g protein, 3.5g fiber), pumpkin seeds (~9g protein, 1.7g fiber), and sunflower seeds."
+  },
+  {
+    "id": "M11", "category": "multi_condition",
+    "question": "Which dairy products have more than 200mg of calcium and less than 5g of fat per serving?",
+    "ground_truth": "Low-fat, calcium-rich dairy includes skim milk (~300mg calcium, 0g fat), non-fat yogurt, and low-fat cottage cheese."
+  },
+  {
+    "id": "M12", "category": "multi_condition",
+    "question": "Which General Mills products have less than 10g of sugar per serving?",
+    "ground_truth": "Lower-sugar General Mills products include Cheerios (~1g sugar), Wheaties (~4g sugar), and Total (~5g sugar) per serving."
+  },
+  {
+    "id": "M13", "category": "multi_condition",
+    "question": "Which fish or seafood products have more than 20g of protein and less than 5g of fat per serving?",
+    "ground_truth": "Lean, high-protein seafood includes tilapia (~23g protein, 2g fat), cod (~20g protein, 1g fat), and shrimp (~20g protein, 1g fat) per 3 oz serving."
+  },
+  {
+    "id": "M14", "category": "multi_condition",
+    "question": "Which protein bars have more than 15g of protein and less than 30g of carbohydrates per bar?",
+    "ground_truth": "High-protein, low-carb bars include Quest bars (~20g protein, 22g net carbs) and certain Atkins bars."
+  },
+  {
+    "id": "M15", "category": "multi_condition",
+    "question": "Which plant-based foods have more than 8g of protein per serving and are not dairy?",
+    "ground_truth": "High-protein plant foods include tempeh (~15g/3oz), edamame (~11g/half cup), tofu (~9g/3oz), and seitan (~21g/3oz)."
+  },
+  {
+    "id": "C01", "category": "category_reasoning",
+    "question": "Summarize the typical nutritional profile of dairy products as a category.",
+    "ground_truth": "Dairy products are high in protein (8–25g), calcium (150–300mg), fat (variable 0–35g). Primary carb is lactose. Provide vitamins B12, D, riboflavin."
+  },
+  {
+    "id": "C02", "category": "category_reasoning",
+    "question": "What are the typical macronutrient ranges for breakfast cereals?",
+    "ground_truth": "Breakfast cereals typically have 20–45g carbohydrates, 2–8g protein, 0–5g fat, 0–10g fiber, and 5–20g sugar per serving (1 cup or 28–60g)."
+  },
+  {
+    "id": "C03", "category": "category_reasoning",
+    "question": "How does the sodium content of processed meats compare to fresh meats?",
+    "ground_truth": "Processed meats (deli meats, sausages, hot dogs) contain 500–1500mg sodium per serving vs. fresh unprocessed meats with 50–100mg per serving."
+  },
+  {
+    "id": "C04", "category": "category_reasoning",
+    "question": "What is the typical calorie density of fast food burgers?",
+    "ground_truth": "Fast food burgers typically range from 250 kcal (small) to 800+ kcal (large/double), with 10–50g fat and 25–60g carbohydrates."
+  },
+  {
+    "id": "C05", "category": "category_reasoning",
+    "question": "Describe the nutritional differences between whole grain and refined grain products.",
+    "ground_truth": "Whole grain products have 2–6g fiber per serving vs. 0–1g for refined. Whole grains also retain more B vitamins, iron, and magnesium. Similar calorie counts but different glycemic impact."
+  },
+  {
+    "id": "C06", "category": "category_reasoning",
+    "question": "What is the typical protein content across different types of beans and legumes?",
+    "ground_truth": "Cooked beans and legumes provide 7–18g protein per half cup: lentils (~9g), black beans (~8g), chickpeas (~7g), edamame (~9g), soybeans (~14g)."
+  },
+  {
+    "id": "C07", "category": "category_reasoning",
+    "question": "How do the fat profiles of nuts compare across different varieties?",
+    "ground_truth": "Most nuts have 14–20g total fat per oz. Walnuts are high in omega-3 (~2.5g ALA/oz). Almonds/cashews are monounsaturated-dominant. Macadamia are highest fat (~21g/oz)."
+  },
+  {
+    "id": "C08", "category": "category_reasoning",
+    "question": "Summarize the sugar content typical of flavored vs. plain yogurt products.",
+    "ground_truth": "Plain Greek yogurt has 6–9g sugar (natural lactose) per 5.3oz. Flavored yogurts typically have 15–25g total sugar (including added sugar). Non-fat flavored can reach 30g."
+  },
+  {
+    "id": "C09", "category": "category_reasoning",
+    "question": "What nutrients are typically high in leafy green vegetables?",
+    "ground_truth": "Leafy greens are high in vitamin K (100–800mcg/serving), vitamin A (as beta-carotene), folate (50–200mcg), vitamin C, iron (~1–3mg), and calcium (~50–150mg). Low in calories (<50 kcal/cup)."
+  },
+  {
+    "id": "C10", "category": "category_reasoning",
+    "question": "How does the calorie content of regular vs. diet/light versions of soft drinks differ?",
+    "ground_truth": "Regular sodas contain 140–180 kcal per 12 oz (from ~39g sugar). Diet/zero-calorie versions contain 0–5 kcal using artificial sweeteners. Caffeine and sodium are similar."
+  },
+  {
+    "id": "C11", "category": "category_reasoning",
+    "question": "What is the typical omega-3 content in fatty fish compared to lean fish?",
+    "ground_truth": "Fatty fish (salmon, mackerel, sardines) provide 1000–3000mg omega-3 (EPA+DHA) per 3oz serving. Lean fish (cod, tilapia, haddock) provide only 100–300mg per 3oz."
+  },
+  {
+    "id": "C12", "category": "category_reasoning",
+    "question": "Summarize the iron content differences between animal-based and plant-based protein sources.",
+    "ground_truth": "Animal sources provide heme iron: beef 2–3mg/3oz, chicken 1mg/3oz (15–35% absorption). Plant sources have non-heme iron: lentils 3.3mg/half cup, spinach 3.2mg/half cup (2–20% absorption)."
+  },
+  {
+    "id": "C13", "category": "category_reasoning",
+    "question": "How do frozen vegetables compare to fresh vegetables in terms of nutrient content?",
+    "ground_truth": "Frozen vegetables retain 80–95% of nutrients vs. fresh (which degrades over time post-harvest). Frozen is often nutritionally comparable or superior for vitamins C, B, and folate."
+  },
+  {
+    "id": "C14", "category": "category_reasoning",
+    "question": "What is the typical glycemic profile of common breakfast foods?",
+    "ground_truth": "High-GI breakfast foods: white bread (~75 GI), corn flakes (~81), instant oatmeal (~79). Lower-GI: steel-cut oats (~55), eggs (~0), Greek yogurt (~11). GI correlates with refined carbohydrate content."
+  },
+  {
+    "id": "C15", "category": "category_reasoning",
+    "question": "Describe the typical macronutrient distribution in granola bars across brands.",
+    "ground_truth": "Granola bars typically have 100–250 kcal, 15–35g carbs, 3–10g fat, 2–7g protein, and 7–15g sugar per bar. Protein bars in this category can have 10–20g protein."
+  }
+]

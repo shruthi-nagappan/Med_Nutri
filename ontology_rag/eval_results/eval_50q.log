@@ -1,0 +1,942 @@
+[RESUME] Loaded 50 existing results
+[START] 150 tasks | 50 done | 100 to run
+[INFO] 50 questions x 3 paths
+
+============================================================
+[PATH A] 0 questions to run (50 already done)
+  [SKIP] A/S01
+  [SKIP] A/S02
+  [SKIP] A/S03
+  [SKIP] A/S04
+  [SKIP] A/S05
+  [SKIP] A/S06
+  [SKIP] A/S07
+  [SKIP] A/S08
+  [SKIP] A/S09
+  [SKIP] A/S10
+  [SKIP] A/S11
+  [SKIP] A/S12
+  [SKIP] A/S13
+  [SKIP] A/S14
+  [SKIP] A/S15
+  [SKIP] A/S16
+  [SKIP] A/S17
+  [SKIP] A/S18
+  [SKIP] A/S19
+  [SKIP] A/S20
+  [SKIP] A/M01
+  [SKIP] A/M02
+  [SKIP] A/M03
+  [SKIP] A/M04
+  [SKIP] A/M05
+  [SKIP] A/M06
+  [SKIP] A/M07
+  [SKIP] A/M08
+  [SKIP] A/M09
+  [SKIP] A/M10
+  [SKIP] A/M11
+  [SKIP] A/M12
+  [SKIP] A/M13
+  [SKIP] A/M14
+  [SKIP] A/M15
+  [SKIP] A/C01
+  [SKIP] A/C02
+  [SKIP] A/C03
+  [SKIP] A/C04
+  [SKIP] A/C05
+  [SKIP] A/C06
+  [SKIP] A/C07
+  [SKIP] A/C08
+  [SKIP] A/C09
+  [SKIP] A/C10
+  [SKIP] A/C11
+  [SKIP] A/C12
+  [SKIP] A/C13
+  [SKIP] A/C14
+  [SKIP] A/C15
+
+============================================================
+     OK 39755.63s | rows=0
+     Answer: # Macronutrient Distribution in Granola Bars
+
+I cannot provide a description of the typical macronutrient distribution i...
+
+============================================================
+[PATH C] 50 questions to run (0 already done)
+  [1/50] S01: How much protein is in chicken breast per serving?...
+     OK 21.54s | rows=?
+     Answer: # Protein in Chicken Breast Per Serving — Ontology-Level Reasoning
+
+## Ontology Analysis
+
+### Class Membership & Propert...
+  [2/50] S02: What is the calorie content of whole milk per serving?...
+     OK 105.02s | rows=?
+     Answer: # Calorie Content of Whole Milk Per Serving — Ontology-Level Reasoning
+
+## Ontology-Level Classification
+
+Before answeri...
+  [3/50] S03: How much sodium is in potato chips per serving?...
+     OK 71.28s | rows=?
+     Answer: # Sodium in Potato Chips Per Serving: Ontology-Level Reasoning
+
+## Class-Level Reasoning
+
+### Identifying the Relevant F...
+  [4/50] S04: What is the sugar content of Coca-Cola per serving?...
+     OK 73.59s | rows=?
+     Answer: # Sugar Content of Coca-Cola Per Serving: Ontology-Level Reasoning
+
+## Direct Knowledge Base Assessment
+
+**The specific ...
+  [5/50] S05: How much fat is in cheddar cheese per serving?...
+     OK 20.19s | rows=?
+     Answer: # Fat Content in Cheddar Cheese Per Serving — Ontology-Level Reasoning
+
+## Ontology Analysis
+
+### Class Membership & Pro...
+  [6/50] S06: What is the fiber content of whole wheat bread per slice?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 10,000 input tokens per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-sonnet-4-6). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca251zQnymuD5vd64CJNk'}
+  [7/50] S07: How much calcium is in Greek yogurt per serving?...
+     OK 54.07s | rows=?
+     Answer: # Calcium in Greek Yogurt Per Serving: Ontology-Level Reasoning
+
+## Ontology-Level Analysis
+
+### Class Membership & Prop...
+  [8/50] S08: What is the iron content of Cheerios cereal per serving?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 10,000 input tokens per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-sonnet-4-6). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca25CVSaEBD7kbuX19dpp'}
+  [9/50] S09: How many calories are in a tablespoon of olive oil?...
+     OK 54.03s | rows=?
+     Answer: # Calories in a Tablespoon of Olive Oil
+
+## Ontology-Level Reasoning
+
+### Class Membership Analysis
+
+Olive oil is a **:F...
+  [10/50] S10: How much vitamin C is in orange juice per serving?...
+     OK 105.4s | rows=?
+     Answer: # Vitamin C in Orange Juice Per Serving: Ontology-Level Reasoning
+
+## Direct Knowledge Graph Evidence
+
+The representativ...
+  [11/50] S11: What is the potassium content of a banana?...
+     OK 70.13s | rows=?
+     Answer: # Potassium Content of a Banana: Ontology-Level Reasoning
+
+## Direct Answer
+
+**A banana is not represented in this knowl...
+  [12/50] S12: How much cholesterol is in an egg?...
+     OK 36.7s | rows=?
+     Answer: # Cholesterol in Eggs: Ontology-Level Reasoning
+
+## Direct Knowledge Graph Assessment
+
+The representative ABox examples ...
+  [13/50] S13: How much protein is in a cup of cooked lentils?...
+     OK 19.64s | rows=?
+     Answer: # Protein Content in a Cup of Cooked Lentils
+
+## Ontology-Level Reasoning
+
+### Class Membership Analysis
+
+Cooked lentils...
+  [14/50] S14: What is the carbohydrate content of white rice per serving?...
+     OK 49.98s | rows=?
+     Answer: # Carbohydrate Content of White Rice Per Serving — Ontology-Level Reasoning
+
+## 1. Class-Level Identification
+
+In the US...
+  [15/50] S15: How much saturated fat is in butter per tablespoon?...
+     OK 67.69s | rows=?
+     Answer: # Saturated Fat in Butter per Tablespoon
+
+## Ontology-Level Reasoning
+
+### Class Membership Analysis
+
+**Butter** is a :F...
+  [16/50] S16: What is the sodium content of soy sauce per teaspoon?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 10,000 input tokens per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-sonnet-4-6). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca25nDhEWHsEYFFP8RXCB'}
+  [17/50] S17: How much zinc is in beef per serving?...
+     OK 56.58s | rows=?
+     Answer: # Zinc in Beef Per Serving: Ontology-Level Reasoning
+
+## Reasoning Framework
+
+### 1. Class-Level Analysis
+
+Using the ont...
+  [18/50] S18: What is the calorie count of peanut butter per tablespoon?...
+     OK 18.92s | rows=?
+     Answer: # Calorie Count of Peanut Butter Per Tablespoon
+
+## Ontology-Level Reasoning
+
+### Class Membership & Property Chain
+
+Usi...
+  [19/50] S19: How much magnesium is in almonds per serving?...
+     OK 51.36s | rows=?
+     Answer: # Magnesium in Almonds: Ontology-Level Reasoning
+
+## Direct Knowledge Graph Assessment
+
+The 20 representative ABox examp...
+  [20/50] S20: What is the vitamin D content of salmon per serving?...
+     OK 70.43s | rows=?
+     Answer: # Vitamin D Content of Salmon Per Serving: Ontology-Level Reasoning
+
+## Ontology Analysis
+
+### Class Membership Assessme...
+  [21/50] M01: Which foods have more than 20g of protein and less than 5g o...
+     OK 31.69s | rows=?
+     Answer: # Ontology-Level Reasoning: High-Protein, Low-Fat Foods
+
+## Formal Query Specification
+
+Using Description Logic notation...
+  [22/50] M02: Which foods have fewer than 100 calories and more than 3g of...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 10,000 input tokens per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-sonnet-4-6). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca26BkTZ2wmrXhDypWHxN'}
+  [23/50] M03: Which breakfast cereals have more than 5g of protein and are...
+     OK 56.22s | rows=?
+     Answer: # Reasoning About Kellogg's Breakfast Cereals with High Protein Content
+
+## Ontology-Level Reasoning Framework
+
+Before a...
+  [24/50] M04: Which snack foods have more than 10g of fat and less than 20...
+     OK 18.2s | rows=?
+     Answer: # Ontology-Level Reasoning: Snack Foods with >10g Fat and <200mg Sodium
+
+## 1. Class-Level Reasoning Framework
+
+### Defi...
+  [25/50] M05: Which beverages have more than 50mg of calcium and less than...
+     OK 49.67s | rows=?
+     Answer: # Ontology-Level Reasoning: Beverages with Ca > 50mg and Energy < 50 kcal per Serving
+
+## 1. Ontology Framing
+
+### Class...
+  [26/50] M06: Which breads have less than 80 calories and at least 2g of f...
+     OK 33.12s | rows=?
+     Answer: # Ontology-Level Reasoning: Low-Calorie, High-Fiber Breads
+
+## 1. Class-Level Analysis
+
+### Identifying the Target Class...
+  [27/50] M07: Which Campbell's soups have less than 500mg of sodium per se...
+     OK 39.9s | rows=?
+     Answer: # Campbell's Soups with Less Than 500mg Sodium Per Serving
+
+## Ontology-Level Reasoning Framework
+
+Before addressing the...
+  [28/50] M08: Which yogurt products have more than 10g of protein and less...
+     OK 32.09s | rows=?
+     Answer: # Yogurt Products: High Protein (>10g) & Low Sugar (<15g) — Ontology-Level Reasoning
+
+## 1. Ontology-Level Class Analysi...
+  [29/50] M09: Which frozen meals have more than 15g of protein and less th...
+     OK 37.37s | rows=?
+     Answer: # Frozen Meals with >15g Protein and <600mg Sodium
+
+## Ontology-Level Reasoning Framework
+
+### Class Identification
+To a...
+  [30/50] M10: Which nuts or seeds have more than 5g of protein and more th...
+     OK 36.4s | rows=?
+     Answer: # Nuts & Seeds: High Protein (>5g) and High Fiber (>3g) per Ounce — Ontology-Level Reasoning
+
+## 1. Ontology Framing
+
+##...
+  [31/50] M11: Which dairy products have more than 200mg of calcium and les...
+     OK 18.94s | rows=?
+     Answer: # Dairy Products: High Calcium (>200mg) & Low Fat (<5g) — Ontological Reasoning
+
+## 1. Ontology-Level Class Analysis
+
+##...
+  [32/50] M12: Which General Mills products have less than 10g of sugar per...
+     OK 48.44s | rows=?
+     Answer: # General Mills Products with Less Than 10g of Sugar Per Serving
+
+## Ontology-Level Reasoning Framework
+
+Before answerin...
+  [33/50] M13: Which fish or seafood products have more than 20g of protein...
+     OK 52.0s | rows=?
+     Answer: # Fish & Seafood Products: High Protein (>20g) / Low Fat (<5g) — Ontology-Level Reasoning
+
+## 1. Ontology-Level Class Re...
+  [34/50] M14: Which protein bars have more than 15g of protein and less th...
+     OK 19.82s | rows=?
+     Answer: # Ontology-Level Reasoning: Protein Bars with >15g Protein & <30g Carbohydrates
+
+## 1. Class-Level Analysis
+
+### Identif...
+  [35/50] M15: Which plant-based foods have more than 8g of protein per ser...
+     OK 35.66s | rows=?
+     Answer: # Plant-Based, Non-Dairy Foods with >8g Protein Per Serving
+
+## Ontology-Level Reasoning Framework
+
+### Class Membership...
+  [36/50] C01: Summarize the typical nutritional profile of dairy products ...
+     OK 36.3s | rows=?
+     Answer: # Nutritional Profile of Dairy Products: Ontology-Level Reasoning
+
+## Reasoning Framework
+
+Although the USDA Food Knowle...
+  [37/50] C02: What are the typical macronutrient ranges for breakfast cere...
+     OK 35.81s | rows=?
+     Answer: # Macronutrient Ranges for Breakfast Cereals: Ontology-Level Reasoning
+
+## Reasoning Framework
+
+In the USDA Food Knowled...
+  [38/50] C03: How does the sodium content of processed meats compare to fr...
+     OK 32.7s | rows=?
+     Answer: # Sodium Content: Processed Meats vs. Fresh Meats — Ontology-Level Reasoning
+
+## 1. Class-Level Framing
+
+Within the USDA...
+  [39/50] C04: What is the typical calorie density of fast food burgers?...
+     OK 37.92s | rows=?
+     Answer: # Calorie Density of Fast Food Burgers: Ontology-Level Reasoning
+
+## Class-Level Identification
+
+In the USDA Food Knowle...
+  [40/50] C05: Describe the nutritional differences between whole grain and...
+     OK 36.02s | rows=?
+     Answer: # Nutritional Differences Between Whole Grain and Refined Grain Products
+
+## Ontology-Level Reasoning Framework
+
+Before ...
+  [41/50] C06: What is the typical protein content across different types o...
+     OK 34.78s | rows=?
+     Answer: # Protein Content in Beans & Legumes: Ontology-Level Reasoning
+
+## Class-Level Reasoning Framework
+
+Using the USDA Food ...
+  [42/50] C07: How do the fat profiles of nuts compare across different var...
+     OK 35.87s | rows=?
+     Answer: # Fat Profile Comparison Across Nut Varieties: An Ontology-Level Analysis
+
+## Reasoning Framework
+
+Using the USDA Food K...
+  [43/50] C08: Summarize the sugar content typical of flavored vs. plain yo...
+     OK 34.05s | rows=?
+     Answer: # Sugar Content Analysis: Flavored vs. Plain Yogurt Products
+
+## Ontology-Level Reasoning Framework
+
+Before diving into ...
+  [44/50] C09: What nutrients are typically high in leafy green vegetables?...
+     OK 37.32s | rows=?
+     Answer: # Nutrient Profile of Leafy Green Vegetables: Ontology-Level Reasoning
+
+## Class-Level Reasoning Framework
+
+Although the...
+  [45/50] C10: How does the calorie content of regular vs. diet/light versi...
+     OK 28.98s | rows=?
+     Answer: # Calorie Content: Regular vs. Diet/Light Soft Drinks — Ontology-Level Reasoning
+
+## 1. Class-Level Framing
+
+Within the ...
+  [46/50] C11: What is the typical omega-3 content in fatty fish compared t...
+     OK 40.48s | rows=?
+     Answer: # Omega-3 Content in Fatty Fish vs. Lean Fish: Ontology-Level Reasoning
+
+## 1. Ontology Mapping: Locating Omega-3 in the...
+  [47/50] C12: Summarize the iron content differences between animal-based ...
+     OK 33.03s | rows=?
+     Answer: # Iron Content Analysis: Animal-Based vs. Plant-Based Protein Sources
+
+## Ontology-Level Reasoning Framework
+
+Before com...
+  [48/50] C13: How do frozen vegetables compare to fresh vegetables in term...
+     OK 40.16s | rows=?
+     Answer: # Frozen vs. Fresh Vegetables: Ontology-Level Nutritional Reasoning
+
+## Framing the Comparison in the Knowledge Graph
+
+W...
+  [49/50] C14: What is the typical glycemic profile of common breakfast foo...
+     OK 19.42s | rows=?
+     Answer: # Glycemic Profile of Common Breakfast Foods: An Ontology-Level Analysis
+
+## Reasoning Framework
+
+Using the USDA Food Kn...
+  [50/50] C15: Describe the typical macronutrient distribution in granola b...
+     OK 47.69s | rows=?
+     Answer: # Macronutrient Distribution in Granola Bars: Ontology-Level Analysis
+
+## Reasoning Framework
+
+Using the USDA Food Knowl...
+
+============================================================
+[PATH baseline] 50 questions to run (0 already done)
+  [1/50] S01: How much protein is in chicken breast per serving?...
+     OK 36.81s | rows=?
+     Answer: # Protein Content in Chicken Breast Per Serving
+
+Based on the retrieved food data, **protein content in chicken breast v...
+  [2/50] S02: What is the calorie content of whole milk per serving?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca27YNCYWmFFDm64USPpS'}
+  [3/50] S03: How much sodium is in potato chips per serving?...
+     OK 15.41s | rows=?
+     Answer: # Sodium Content in Potato Chips Per Serving
+
+Based on the retrieved data, **sodium content in potato chips varies signi...
+  [4/50] S04: What is the sugar content of Coca-Cola per serving?...
+     OK 22.76s | rows=?
+     Answer: # Sugar Content of Coca-Cola
+
+Based on the retrieved food data, I found information for a cola product that matches Coca...
+  [5/50] S05: How much fat is in cheddar cheese per serving?...
+     OK 24.41s | rows=?
+     Answer: # Fat Content in Cheddar Cheese Per Serving
+
+Based on the retrieved data, the fat content in cheddar cheese varies by br...
+  [6/50] S06: What is the fiber content of whole wheat bread per slice?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca27ebRCiHuhiPZLRjjuh'}
+  [7/50] S07: How much calcium is in Greek yogurt per serving?...
+     OK 12.65s | rows=?
+     Answer: # Calcium Content in Greek Yogurt
+
+Based on the food data provided, **Greek yogurt contains approximately 100-110 mg of ...
+  [8/50] S08: What is the iron content of Cheerios cereal per serving?...
+     OK 11.82s | rows=?
+     Answer: # Iron Content in Cheerios Cereal
+
+Based on the retrieved data, **General Mills Cheerios cereal contains 16.1 mg of iron...
+  [9/50] S09: How many calories are in a tablespoon of olive oil?...
+     OK 11.7s | rows=?
+     Answer: # Calories in a Tablespoon of Olive Oil
+
+Based on the food data provided, **a tablespoon of olive oil contains 800 calor...
+  [10/50] S10: How much vitamin C is in orange juice per serving?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca27iyrvyfgu9ZSX8e7Fr'}
+  [11/50] S11: What is the potassium content of a banana?...
+     OK 14.19s | rows=?
+     Answer: # Potassium Content of Bananas
+
+Based on the retrieved food data, the potassium content varies depending on the form of ...
+  [12/50] S12: How much cholesterol is in an egg?...
+     OK 11.7s | rows=?
+     Answer: # Cholesterol Content in Eggs
+
+Based on the food data provided, **a typical egg contains approximately 370-375 mg of cho...
+  [13/50] S13: How much protein is in a cup of cooked lentils?...
+     OK 12.87s | rows=?
+     Answer: # Protein in Cooked Lentils
+
+Based on the food data provided, I cannot give you a precise answer for a full cup of cooke...
+  [14/50] S14: What is the carbohydrate content of white rice per serving?...
+     OK 11.32s | rows=?
+     Answer: # Carbohydrate Content of White Rice Per Serving
+
+Based on the retrieved data, the carbohydrate content of white rice va...
+  [15/50] S15: How much saturated fat is in butter per tablespoon?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca27pHxzfvTH1rvzrQX65'}
+  [16/50] S16: What is the sodium content of soy sauce per teaspoon?...
+     OK 14.7s | rows=?
+     Answer: # Sodium Content of Soy Sauce Per Teaspoon
+
+Based on the retrieved food data, here are the sodium contents for soy sauce...
+  [17/50] S17: How much zinc is in beef per serving?...
+     OK 11.3s | rows=?
+     Answer: # Zinc Content in Beef Per Serving
+
+Based on the food data provided, the zinc content in beef varies depending on the ty...
+  [18/50] S18: What is the calorie count of peanut butter per tablespoon?...
+     OK 12.08s | rows=?
+     Answer: # Peanut Butter Calories Per Tablespoon
+
+Based on the food data provided, **standard peanut butter contains approximatel...
+  [19/50] S19: How much magnesium is in almonds per serving?...
+     OK 12.85s | rows=?
+     Answer: # Magnesium Content in Almonds Per Serving
+
+Based on the retrieved food data, here are the magnesium amounts for almond ...
+  [20/50] S20: What is the vitamin D content of salmon per serving?...
+     OK 12.45s | rows=?
+     Answer: # Vitamin D Content of Salmon Per Serving
+
+Based on the retrieved food data, **vitamin D content varies significantly de...
+  [21/50] M01: Which foods have more than 20g of protein and less than 5g o...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca27vWSWVAoKZd1LcMKxL'}
+  [22/50] M02: Which foods have fewer than 100 calories and more than 3g of...
+     OK 26.44s | rows=?
+     Answer: # Foods with Fewer Than 100 Calories and More Than 3g of Fiber
+
+Based on the retrieved food data provided, **there are n...
+  [23/50] M03: Which breakfast cereals have more than 5g of protein and are...
+     OK 23.45s | rows=?
+     Answer: Based on the retrieved food data provided, there is **only 1 Kellogg's breakfast cereal with more than 5g of protein**:
+...
+  [24/50] M04: Which snack foods have more than 10g of fat and less than 20...
+     OK 13.41s | rows=?
+     Answer: # Snack Foods with >10g Fat and <200mg Sodium
+
+Based on the retrieved food data, **no snack foods meet both criteria** o...
+  [25/50] M05: Which beverages have more than 50mg of calcium and less than...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca282ecJVfBLAcVa8Uf4B'}
+  [26/50] M06: Which breads have less than 80 calories and at least 2g of f...
+     OK 15.14s | rows=?
+     Answer: # Breads with Less Than 80 Calories and At Least 2g Fiber Per Slice
+
+Based on the provided food data, **none of the brea...
+  [27/50] M07: Which Campbell's soups have less than 500mg of sodium per se...
+     OK 10.49s | rows=?
+     Answer: Based on the retrieved food data provided, **there are no Campbell's soups listed**. 
+
+The data includes soups from othe...
+  [28/50] M08: Which yogurt products have more than 10g of protein and less...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca286ESN67uJXYF8snLbu'}
+  [29/50] M09: Which frozen meals have more than 15g of protein and less th...
+     OK 25.13s | rows=?
+     Answer: # Frozen Meals with >15g Protein and <600mg Sodium
+
+Based on the retrieved food data, here are the items that meet both ...
+  [30/50] M10: Which nuts or seeds have more than 5g of protein and more th...
+     OK 12.99s | rows=?
+     Answer: # Nuts and Seeds with >5g Protein and >3g Fiber per Ounce
+
+Based on the retrieved food data, **one product meets both cr...
+  [31/50] M11: Which dairy products have more than 200mg of calcium and les...
+     OK 11.82s | rows=?
+     Answer: # Dairy Products with >200mg Calcium and <5g Fat per Serving
+
+Based on the retrieved food data, only **one dairy product...
+  [32/50] M12: Which General Mills products have less than 10g of sugar per...
+     OK 24.65s | rows=?
+     Answer: # General Mills Products with Less Than 10g of Sugar Per Serving
+
+Based on the retrieved food data provided, **there are...
+  [33/50] M13: Which fish or seafood products have more than 20g of protein...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca28DJHV5ZcPds7U2aVyy'}
+  [34/50] M14: Which protein bars have more than 15g of protein and less th...
+     OK 14.72s | rows=?
+     Answer: # Protein Bars Meeting Your Criteria
+
+Based on the retrieved food data, **only 1 protein bar** meets both criteria (>15g...
+  [35/50] M15: Which plant-based foods have more than 8g of protein per ser...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca28FwYeCGxgVTwDWUtwy'}
+  [36/50] C01: Summarize the typical nutritional profile of dairy products ...
+     OK 28.01s | rows=?
+     Answer: # Typical Nutritional Profile of Dairy Products
+
+Based on the retrieved data, here's a summary of dairy products as a ca...
+  [37/50] C02: What are the typical macronutrient ranges for breakfast cere...
+     OK 11.39s | rows=?
+     Answer: # Typical Macronutrient Ranges for Breakfast Cereals
+
+Based on the retrieved food data, here are the typical macronutrie...
+  [38/50] C03: How does the sodium content of processed meats compare to fr...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca28LLriGZn3h3BD9Sr73'}
+  [39/50] C04: What is the typical calorie density of fast food burgers?...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca28N7T7i1paSx1X3QSnT'}
+  [40/50] C05: Describe the nutritional differences between whole grain and...
+     OK 27.83s | rows=?
+     Answer: # Nutritional Differences Between Whole Grain and Refined Grain Products
+
+Based on the food data provided, here are the ...
+  [41/50] C06: What is the typical protein content across different types o...
+     OK 12.38s | rows=?
+     Answer: # Protein Content in Beans and Legumes
+
+Based on the retrieved food data, here's the typical protein content across diff...
+  [42/50] C07: How do the fat profiles of nuts compare across different var...
+     OK 11.36s | rows=?
+     Answer: # Fat Profile Comparison Across Nut Varieties
+
+Based on the retrieved data, here's how the fat profiles compare across d...
+  [43/50] C08: Summarize the sugar content typical of flavored vs. plain yo...
+     OK 12.84s | rows=?
+     Answer: # Sugar Content: Flavored vs. Plain Yogurt
+
+Based on the retrieved food data, here's a clear comparison:
+
+## Plain Yogur...
+  [44/50] C09: What nutrients are typically high in leafy green vegetables?...
+     OK 11.18s | rows=?
+     Answer: # Nutrients Typically High in Leafy Green Vegetables
+
+Based on the food data provided, here are the nutrients that are n...
+  [45/50] C10: How does the calorie content of regular vs. diet/light versi...
+     OK 12.22s | rows=?
+     Answer: # Calorie Content: Regular vs. Diet/Light Soft Drinks
+
+Based on the retrieved food data, here's what I can tell you:
+
+##...
+  [46/50] C11: What is the typical omega-3 content in fatty fish compared t...
+     OK 10.92s | rows=?
+     Answer: # Omega-3 Content: Fatty Fish vs. Lean Fish
+
+Based on the food data provided, I can offer the following comparison:
+
+## ...
+  [47/50] C12: Summarize the iron content differences between animal-based ...
+     ERROR: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'message': "This request would exceed your organization's rate limit of 5 requests per minute (org: 9ab2e66c-c578-43ca-a874-cb898a7e2060, model: claude-haiku-4-5-20251001). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://claude.com/contact-sales to discuss your options for a rate limit increase."}, 'request_id': 'req_011Ca28X5UJi2aGWSfur2Ccn'}
+  [48/50] C13: How do frozen vegetables compare to fresh vegetables in term...
+     OK 14.03s | rows=?
+     Answer: # Frozen Vegetables: Nutrient Content Analysis
+
+Based on the frozen vegetable data provided, I can share these observati...
+  [49/50] C14: What is the typical glycemic profile of common breakfast foo...
+     OK 13.02s | rows=?
+     Answer: # Glycemic Profile of Common Breakfast Foods
+
+Based on the retrieved data, here's the typical glycemic profile of these ...
+  [50/50] C15: Describe the typical macronutrient distribution in granola b...
+     OK 11.97s | rows=?
+     Answer: # Typical Macronutrient Distribution in Granola Bars
+
+Based on the 10 granola bar products analyzed, here's the typical ...
+
+============================================================
+[DONE] All queries complete. Running LLM judge...
+
+[JUDGE] Path A (50 results)...
+  S01: C=0.95 F=1.00 R=1.00
+  S02: C=0.00 F=1.00 R=0.50
+  S03: C=0.15 F=1.00 R=1.00
+  S04: C=0.00 F=1.00 R=0.50
+  Judge error on S05: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on S06: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S07: C=0.25 F=1.00 R=1.00
+  S08: C=0.85 F=1.00 R=1.00
+  S09: C=0.00 F=1.00 R=0.00
+  Judge error on S10: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S11: C=0.00 F=1.00 R=0.50
+  Judge error on S12: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on S13: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S14: C=0.65 F=1.00 R=1.00
+  S15: C=0.00 F=1.00 R=0.00
+  S16: C=0.15 F=0.85 R=0.70
+  Judge error on S17: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S18: C=0.00 F=1.00 R=0.50
+  S19: C=0.15 F=1.00 R=0.40
+  Judge error on S20: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on M01: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M02: C=0.00 F=1.00 R=1.00
+  Judge error on M03: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M04: C=0.00 F=1.00 R=1.00
+  M05: C=0.00 F=1.00 R=1.00
+  M06: C=0.00 F=1.00 R=1.00
+  M07: C=0.00 F=1.00 R=0.50
+  M08: C=0.00 F=1.00 R=1.00
+  Judge error on M09: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M10: C=0.00 F=1.00 R=1.00
+  Judge error on M11: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M12: C=0.15 F=1.00 R=0.20
+  M13: C=0.00 F=1.00 R=0.50
+  M14: C=0.00 F=1.00 R=1.00
+  Judge error on M15: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C01: C=0.00 F=1.00 R=0.00
+  C02: C=0.00 F=1.00 R=0.50
+  C03: C=0.00 F=1.00 R=0.50
+  C04: C=0.00 F=1.00 R=0.50
+  C05: C=0.00 F=1.00 R=0.00
+  C06: C=0.00 F=1.00 R=0.00
+  Judge error on C07: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C08: C=0.00 F=1.00 R=0.00
+  C09: C=0.00 F=1.00 R=0.00
+  C10: C=0.00 F=1.00 R=0.00
+  C11: C=0.00 F=1.00 R=0.00
+  C12: C=0.00 F=1.00 R=0.00
+  C13: C=0.00 F=1.00 R=0.00
+  C14: C=0.00 F=1.00 R=0.00
+  C15: C=0.00 F=1.00 R=0.00
+  AVG: C=0.089 F=0.996 R=0.481 (n=37)
+
+[JUDGE] Path C (50 results)...
+  S01: C=0.65 F=0.45 R=0.70
+  Judge error on S02: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S03: C=0.75 F=0.45 R=0.60
+  S04: C=0.00 F=0.85 R=0.15
+  S05: C=0.65 F=0.70 R=0.45
+  S07: C=0.45 F=0.35 R=0.40
+  S09: C=0.95 F=0.60 R=0.85
+  Judge error on S10: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S11: C=0.15 F=0.45 R=0.20
+  S12: C=0.85 F=0.75 R=0.70
+  S13: C=0.95 F=0.85 R=0.90
+  S14: C=0.35 F=0.45 R=0.40
+  S15: C=0.95 F=0.90 R=1.00
+  Judge error on S17: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S18: C=0.95 F=0.70 R=0.85
+  S19: C=0.85 F=0.70 R=0.75
+  S20: C=0.00 F=0.50 R=0.20
+  M01: C=0.15 F=0.85 R=0.20
+  M03: C=0.75 F=0.65 R=0.85
+  M04: C=0.35 F=0.45 R=0.60
+  M05: C=0.45 F=0.35 R=0.70
+  M06: C=0.15 F=0.85 R=0.20
+  M07: C=0.15 F=0.20 R=0.25
+  M08: C=0.15 F=0.30 R=0.25
+  M09: C=0.25 F=0.30 R=0.40
+  M10: C=0.45 F=0.35 R=0.70
+  M11: C=0.65 F=0.55 R=0.70
+  M12: C=0.25 F=0.15 R=0.30
+  M13: C=0.65 F=0.55 R=0.70
+  M14: C=0.15 F=0.25 R=0.30
+  M15: C=0.25 F=0.30 R=0.40
+  C01: C=0.65 F=0.45 R=0.50
+  C02: C=0.65 F=0.55 R=0.70
+  C03: C=0.25 F=0.30 R=0.40
+  C04: C=0.65 F=0.45 R=0.40
+  C05: C=0.45 F=0.35 R=0.40
+  C06: C=0.75 F=0.45 R=0.85
+  C07: C=0.25 F=0.15 R=0.30
+  C08: C=0.45 F=0.35 R=0.40
+  C09: C=0.65 F=0.45 R=0.70
+  C10: C=0.65 F=0.55 R=0.70
+  C11: C=0.00 F=0.20 R=0.10
+  C12: C=0.45 F=0.35 R=0.40
+  C13: C=0.25 F=0.40 R=0.30
+  C14: C=0.35 F=0.45 R=0.60
+  C15: C=0.35 F=0.45 R=0.40
+  AVG: C=0.467 F=0.481 R=0.508 (n=43)
+
+[JUDGE] Path baseline (50 results)...
+  S01: C=0.95 F=1.00 R=1.00
+  S03: C=0.45 F=1.00 R=1.00
+  S04: C=0.27 F=1.00 R=1.00
+  S05: C=0.05 F=1.00 R=1.00
+  S07: C=0.25 F=1.00 R=1.00
+  S08: C=0.75 F=1.00 R=1.00
+  S09: C=0.00 F=1.00 R=1.00
+  S11: C=1.00 F=0.85 R=1.00
+  S12: C=0.15 F=1.00 R=1.00
+  S13: C=0.00 F=1.00 R=0.50
+  S14: C=0.30 F=1.00 R=1.00
+  S16: C=0.05 F=1.00 R=1.00
+  S17: C=0.45 F=1.00 R=0.85
+  S18: C=0.95 F=0.90 R=1.00
+  S19: C=0.15 F=1.00 R=0.70
+  S20: C=0.15 F=1.00 R=0.95
+  M02: C=0.15 F=0.85 R=0.95
+  M03: C=0.25 F=0.90 R=0.95
+  M04: C=0.15 F=0.85 R=1.00
+  M06: C=0.00 F=0.95 R=1.00
+  M07: C=0.00 F=1.00 R=1.00
+  M09: C=0.35 F=0.60 R=0.85
+  M10: C=0.15 F=1.00 R=0.20
+  M11: C=0.35 F=1.00 R=1.00
+  M12: C=0.00 F=1.00 R=1.00
+  M14: C=0.50 F=1.00 R=1.00
+  C01: C=0.75 F=0.85 R=0.90
+  C02: C=0.15 F=0.85 R=1.00
+  C05: C=0.72 F=0.65 R=0.95
+  C06: C=0.25 F=0.85 R=0.70
+  C07: C=0.15 F=0.20 R=0.75
+  C08: C=0.75 F=1.00 R=1.00
+  C09: C=0.75 F=0.85 R=0.95
+  C10: C=0.15 F=0.85 R=0.40
+  C11: C=0.25 F=0.85 R=0.70
+  C13: C=0.15 F=0.95 R=0.20
+  C14: C=0.45 F=0.70 R=0.65
+  C15: C=0.25 F=0.40 R=0.85
+  AVG: C=0.331 F=0.892 R=0.868 (n=38)
+
+============================================================
+EVALUATION COMPLETE
+  Raw results:  C:\Users\mrnai\Downloads\Fall'25\Knowledge Graph\Final_Documents\final_code\ontology_rag\eval_results\raw_results_50q.json
+  Judge scores: C:\Users\mrnai\Downloads\Fall'25\Knowledge Graph\Final_Documents\final_code\ontology_rag\eval_results/judge_scores_50q.json
+  Poster table: C:\Users\mrnai\Downloads\Fall'25\Knowledge Graph\Final_Documents\final_code\ontology_rag\eval_results\poster_table_50q.md
+============================================================
+
+## FINAL SUMMARY
+
+  Path A — LLM-Generated SPARQL:
+    Correctness : 0.089
+    Faithfulness: 0.996
+    Relevancy   : 0.481
+    Avg Latency : 908.98s
+    p95 Latency : 450.77s
+    Error Rate  : 0.0
+
+  Path C — Ontology Context (DL Reasoning):
+    Correctness : 0.467
+    Faithfulness: 0.481
+    Relevancy   : 0.508
+    Avg Latency : 45.66s
+    p95 Latency : 90.1s
+    Error Rate  : 0.08
+
+  Baseline — Text RAG (ChromaDB):
+    Correctness : 0.331
+    Faithfulness: 0.892
+    Relevancy   : 0.868
+    Avg Latency : 17.32s
+    p95 Latency : 27.83s
+    Error Rate  : 0.24
+
+ype': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on C15: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  AVG: C=0.097 F=0.991 R=0.587 (n=47)
+
+[JUDGE] Path C (50 results)...
+  S01: C=0.65 F=0.45 R=0.70
+  S02: C=0.95 F=0.70 R=0.85
+  Judge error on S03: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on S04: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S05: C=0.85 F=0.70 R=0.45
+  S06: C=0.85 F=0.70 R=0.90
+  S07: C=0.75 F=0.45 R=0.85
+  S08: C=0.35 F=0.45 R=0.40
+  Judge error on S09: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S10: C=0.75 F=0.60 R=0.85
+  S11: C=0.00 F=0.95 R=0.15
+  Judge error on S12: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S13: C=0.95 F=0.70 R=0.85
+  S14: C=0.65 F=0.60 R=0.75
+  S15: C=0.85 F=0.60 R=0.75
+  Judge error on S16: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S17: C=0.00 F=0.50 R=0.20
+  S18: C=0.95 F=0.85 R=0.90
+  S19: C=0.85 F=0.70 R=0.75
+  S20: C=0.00 F=0.50 R=0.20
+  M01: C=0.25 F=0.40 R=0.30
+  M02: C=0.35 F=0.75 R=0.80
+  Judge error on M03: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M04: C=0.35 F=0.45 R=0.70
+  M05: C=0.25 F=0.40 R=0.60
+  M06: C=0.15 F=0.25 R=0.30
+  M07: C=0.15 F=0.20 R=0.25
+  M08: C=0.15 F=0.20 R=0.30
+  Judge error on M09: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on M10: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on M11: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M12: C=0.15 F=0.20 R=0.25
+  M14: C=0.15 F=0.30 R=0.25
+  Judge error on M15: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on C01: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C02: C=0.35 F=0.45 R=0.60
+  Judge error on C03: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C04: C=0.15 F=0.20 R=0.25
+  C05: C=0.45 F=0.50 R=0.35
+  C06: C=0.45 F=0.35 R=0.60
+  C08: C=0.35 F=0.25 R=0.20
+  C09: C=0.45 F=0.35 R=0.40
+  Judge error on C10: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C12: C=0.65 F=0.45 R=0.70
+  C13: C=0.25 F=0.15 R=0.30
+  C14: C=0.35 F=0.25 R=0.40
+  C15: C=0.25 F=0.40 R=0.35
+  AVG: C=0.443 F=0.469 R=0.513 (n=34)
+
+[JUDGE] Path baseline (50 results)...
+  S01: C=0.85 F=0.95 R=1.00
+  S02: C=0.15 F=1.00 R=1.00
+  S03: C=0.45 F=1.00 R=1.00
+  Judge error on S04: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S05: C=0.05 F=1.00 R=1.00
+  S06: C=0.05 F=1.00 R=1.00
+  Judge error on S07: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S08: C=0.75 F=1.00 R=1.00
+  S09: C=0.05 F=1.00 R=1.00
+  S10: C=0.25 F=1.00 R=1.00
+  S11: C=0.15 F=1.00 R=0.40
+  S12: C=0.15 F=1.00 R=1.00
+  S13: C=0.00 F=1.00 R=0.50
+  S14: C=0.45 F=1.00 R=0.95
+  Judge error on S15: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S16: C=0.05 F=1.00 R=1.00
+  Judge error on S17: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  S18: C=0.95 F=0.90 R=1.00
+  S19: C=0.15 F=1.00 R=0.70
+  S20: C=0.15 F=1.00 R=0.95
+  M01: C=0.15 F=1.00 R=1.00
+  M02: C=0.15 F=0.85 R=0.95
+  M03: C=0.25 F=0.80 R=0.90
+  Judge error on M04: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M05: C=0.15 F=0.85 R=0.95
+  M06: C=0.15 F=0.85 R=0.90
+  Judge error on M07: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on M08: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on M09: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M10: C=0.15 F=1.00 R=0.85
+  M11: C=0.25 F=0.90 R=0.95
+  M12: C=0.00 F=1.00 R=1.00
+  M13: C=0.15 F=0.85 R=0.90
+  Judge error on M14: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  M15: C=0.25 F=0.10 R=0.85
+  Judge error on C01: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on C02: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on C03: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C04: C=0.35 F=0.85 R=0.40
+  C05: C=0.72 F=0.85 R=0.95
+  C06: C=0.35 F=0.85 R=0.90
+  C07: C=0.15 F=0.20 R=0.75
+  Judge error on C08: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on C09: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C10: C=0.25 F=0.70 R=0.60
+  C11: C=0.25 F=0.85 R=0.70
+  Judge error on C12: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  Judge error on C13: Error code: 429 - {'type': 'error', 'error': {'type': 'rate_limit_error', 'messa
+  C14: C=0.45 F=0.70 R=0.65
+  C15: C=0.25 F=0.70 R=1.00
+  AVG: C=0.267 F=0.875 R=0.874 (n=34)
+
+============================================================
+EVALUATION COMPLETE
+  Raw results:  C:\Users\mrnai\Downloads\Fall'25\Knowledge Graph\Final_Documents\final_code\ontology_rag\eval_results\raw_results_50q.json
+  Judge scores: C:\Users\mrnai\Downloads\Fall'25\Knowledge Graph\Final_Documents\final_code\ontology_rag\eval_results/judge_scores_50q.json
+  Poster table: C:\Users\mrnai\Downloads\Fall'25\Knowledge Graph\Final_Documents\final_code\ontology_rag\eval_results\poster_table_50q.md
+============================================================
+
+## FINAL SUMMARY
+
+  Path A — LLM-Generated SPARQL:
+    Correctness : 0.097
+    Faithfulness: 0.991
+    Relevancy   : 0.587
+    Avg Latency : 974.99s
+    p95 Latency : 450.77s
+    Error Rate  : 0.0
+
+  Path C — Ontology Context (DL Reasoning):
+    Correctness : 0.443
+    Faithfulness: 0.469
+    Relevancy   : 0.513
+    Avg Latency : 44.47s
+    p95 Latency : 89.88s
+    Error Rate  : 0.06
+
+  Baseline — Text RAG (ChromaDB):
+    Correctness : 0.267
+    Faithfulness: 0.875
+    Relevancy   : 0.874
+    Avg Latency : 11.25s
+    p95 Latency : 14.38s
+    Error Rate  : 0.0
+
