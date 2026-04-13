@@ -1,0 +1,44 @@
+# API keys and secrets
+.env
+*.env
+.env.*
+
+# Large data files (too big for GitHub)
+*.json
+!nutrient_map.json
+!sample_map_100.json
+!sample_nutrient_map_100.json
+FoodData_Central_*.json
+
+# Large TTL files
+final_branded_food_kg.ttl
+nutrient_map.ttl
+sample_branded_food_kg_5000.ttl
+
+# Eval raw outputs (large, regeneratable)
+ontology_rag/eval_results/raw_results*.json
+ontology_rag/smoke_test_results.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ChromaDB (large binary index)
+ontology_rag/chroma_db/
+
+# FAISS index (rebuilt from TTL)
+ontology_rag/faiss_index/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

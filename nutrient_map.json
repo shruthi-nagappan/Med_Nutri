@@ -1,0 +1,983 @@
+{
+  "1003": {
+    "fda_id": 1003,
+    "number": "203",
+    "unit": "g",
+    "short_label": "Protein",
+    "full_label": "Protein",
+    "local_name": "Protein",
+    "acronym": null
+  },
+  "1004": {
+    "fda_id": 1004,
+    "number": "204",
+    "unit": "g",
+    "short_label": "Total lipid (fat)",
+    "full_label": "Total lipid (fat)",
+    "local_name": "Total_Lipid_Fat",
+    "acronym": "fat"
+  },
+  "1005": {
+    "fda_id": 1005,
+    "number": "205",
+    "unit": "g",
+    "short_label": "Carbohydrate",
+    "full_label": "Carbohydrate, by difference",
+    "local_name": "Carbohydrate_Difference",
+    "acronym": null
+  },
+  "1008": {
+    "fda_id": 1008,
+    "number": "208",
+    "unit": "kcal",
+    "short_label": "Energy",
+    "full_label": "Energy",
+    "local_name": "Energy",
+    "acronym": null
+  },
+  "2000": {
+    "fda_id": 2000,
+    "number": "269",
+    "unit": "g",
+    "short_label": "Total Sugars",
+    "full_label": "Total Sugars",
+    "local_name": "Total_Sugars",
+    "acronym": null
+  },
+  "1079": {
+    "fda_id": 1079,
+    "number": "291",
+    "unit": "g",
+    "short_label": "Fiber",
+    "full_label": "Fiber, total dietary",
+    "local_name": "Fiber_Dietary",
+    "acronym": null
+  },
+  "1087": {
+    "fda_id": 1087,
+    "number": "301",
+    "unit": "mg",
+    "short_label": "Calcium",
+    "full_label": "Calcium, Ca",
+    "local_name": "Calcium_Ca",
+    "acronym": "Ca"
+  },
+  "1089": {
+    "fda_id": 1089,
+    "number": "303",
+    "unit": "mg",
+    "short_label": "Iron",
+    "full_label": "Iron, Fe",
+    "local_name": "Iron_Fe",
+    "acronym": "Fe"
+  },
+  "1093": {
+    "fda_id": 1093,
+    "number": "307",
+    "unit": "mg",
+    "short_label": "Sodium",
+    "full_label": "Sodium, Na",
+    "local_name": "Sodium_Na",
+    "acronym": "Na"
+  },
+  "1104": {
+    "fda_id": 1104,
+    "number": "318",
+    "unit": "IU",
+    "short_label": "Vitamin A",
+    "full_label": "Vitamin A, IU",
+    "local_name": "Vitamin_A_IU",
+    "acronym": "IU"
+  },
+  "1162": {
+    "fda_id": 1162,
+    "number": "401",
+    "unit": "mg",
+    "short_label": "Vitamin C",
+    "full_label": "Vitamin C, total ascorbic acid",
+    "local_name": "Vitamin_C_Ascorbic",
+    "acronym": null
+  },
+  "1253": {
+    "fda_id": 1253,
+    "number": "601",
+    "unit": "mg",
+    "short_label": "Cholesterol",
+    "full_label": "Cholesterol",
+    "local_name": "Cholesterol",
+    "acronym": null
+  },
+  "1257": {
+    "fda_id": 1257,
+    "number": "605",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total trans",
+    "local_name": "Fatty_Acids_Trans",
+    "acronym": null
+  },
+  "1258": {
+    "fda_id": 1258,
+    "number": "606",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total saturated",
+    "local_name": "Fatty_Acids_Saturated",
+    "acronym": null
+  },
+  "1292": {
+    "fda_id": 1292,
+    "number": "645",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total monounsaturated",
+    "local_name": "Fatty_Acids_Monounsaturated",
+    "acronym": null
+  },
+  "1293": {
+    "fda_id": 1293,
+    "number": "646",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total polyunsaturated",
+    "local_name": "Fatty_Acids_Polyunsaturated",
+    "acronym": null
+  },
+  "1092": {
+    "fda_id": 1092,
+    "number": "306",
+    "unit": "mg",
+    "short_label": "Potassium",
+    "full_label": "Potassium, K",
+    "local_name": "Potassium_K",
+    "acronym": "K"
+  },
+  "1110": {
+    "fda_id": 1110,
+    "number": "324",
+    "unit": "IU",
+    "short_label": "Vitamin D (D2 + D3)",
+    "full_label": "Vitamin D (D2 + D3), International Units",
+    "local_name": "Vitamin_D_D2_D3",
+    "acronym": null
+  },
+  "1235": {
+    "fda_id": 1235,
+    "number": "539",
+    "unit": "g",
+    "short_label": "Sugars",
+    "full_label": "Sugars, added",
+    "local_name": "Sugars_Added",
+    "acronym": "added"
+  },
+  "1090": {
+    "fda_id": 1090,
+    "number": "304",
+    "unit": "mg",
+    "short_label": "Magnesium",
+    "full_label": "Magnesium, Mg",
+    "local_name": "Magnesium_Mg",
+    "acronym": "Mg"
+  },
+  "1091": {
+    "fda_id": 1091,
+    "number": "305",
+    "unit": "mg",
+    "short_label": "Phosphorus",
+    "full_label": "Phosphorus, P",
+    "local_name": "Phosphorus_P",
+    "acronym": "P"
+  },
+  "1082": {
+    "fda_id": 1082,
+    "number": "295",
+    "unit": "g",
+    "short_label": "Fiber",
+    "full_label": "Fiber, soluble",
+    "local_name": "Fiber_Soluble",
+    "acronym": null
+  },
+  "1084": {
+    "fda_id": 1084,
+    "number": "297",
+    "unit": "g",
+    "short_label": "Fiber",
+    "full_label": "Fiber, insoluble",
+    "local_name": "Fiber_Insoluble",
+    "acronym": null
+  },
+  "1165": {
+    "fda_id": 1165,
+    "number": "404",
+    "unit": "mg",
+    "short_label": "Thiamin",
+    "full_label": "Thiamin",
+    "local_name": "Thiamin",
+    "acronym": null
+  },
+  "1167": {
+    "fda_id": 1167,
+    "number": "406",
+    "unit": "mg",
+    "short_label": "Niacin",
+    "full_label": "Niacin",
+    "local_name": "Niacin",
+    "acronym": null
+  },
+  "1086": {
+    "fda_id": 1086,
+    "number": "299",
+    "unit": "g",
+    "short_label": "Total sugar alcohols",
+    "full_label": "Total sugar alcohols",
+    "local_name": "Total_Sugar_Alcohols",
+    "acronym": null
+  },
+  "1166": {
+    "fda_id": 1166,
+    "number": "405",
+    "unit": "mg",
+    "short_label": "Riboflavin",
+    "full_label": "Riboflavin",
+    "local_name": "Riboflavin",
+    "acronym": null
+  },
+  "1175": {
+    "fda_id": 1175,
+    "number": "415",
+    "unit": "mg",
+    "short_label": "Vitamin B-6",
+    "full_label": "Vitamin B-6",
+    "local_name": "Vitamin_B_6",
+    "acronym": null
+  },
+  "1101": {
+    "fda_id": 1101,
+    "number": "315",
+    "unit": "mg",
+    "short_label": "Manganese",
+    "full_label": "Manganese, Mn",
+    "local_name": "Manganese_Mn",
+    "acronym": "Mn"
+  },
+  "1103": {
+    "fda_id": 1103,
+    "number": "317",
+    "unit": "µg",
+    "short_label": "Selenium",
+    "full_label": "Selenium, Se",
+    "local_name": "Selenium_Se",
+    "acronym": "Se"
+  },
+  "1177": {
+    "fda_id": 1177,
+    "number": "417",
+    "unit": "µg",
+    "short_label": "Folate",
+    "full_label": "Folate, total",
+    "local_name": "Folate_Total",
+    "acronym": "total"
+  },
+  "1178": {
+    "fda_id": 1178,
+    "number": "418",
+    "unit": "µg",
+    "short_label": "Vitamin B-12",
+    "full_label": "Vitamin B-12",
+    "local_name": "Vitamin_B_12",
+    "acronym": null
+  },
+  "1095": {
+    "fda_id": 1095,
+    "number": "309",
+    "unit": "mg",
+    "short_label": "Zinc",
+    "full_label": "Zinc, Zn",
+    "local_name": "Zinc_Zn",
+    "acronym": "Zn"
+  },
+  "1098": {
+    "fda_id": 1098,
+    "number": "312",
+    "unit": "mg",
+    "short_label": "Copper",
+    "full_label": "Copper, Cu",
+    "local_name": "Copper_Cu",
+    "acronym": "Cu"
+  },
+  "1100": {
+    "fda_id": 1100,
+    "number": "314",
+    "unit": "µg",
+    "short_label": "Iodine",
+    "full_label": "Iodine, I",
+    "local_name": "Iodine_I",
+    "acronym": "I"
+  },
+  "1170": {
+    "fda_id": 1170,
+    "number": "410",
+    "unit": "mg",
+    "short_label": "Pantothenic acid",
+    "full_label": "Pantothenic acid",
+    "local_name": "Pantothenic_Acid",
+    "acronym": null
+  },
+  "1186": {
+    "fda_id": 1186,
+    "number": "431",
+    "unit": "µg",
+    "short_label": "Folic acid",
+    "full_label": "Folic acid",
+    "local_name": "Folic_Acid",
+    "acronym": null
+  },
+  "1176": {
+    "fda_id": 1176,
+    "number": "416",
+    "unit": "µg",
+    "short_label": "Biotin",
+    "full_label": "Biotin",
+    "local_name": "Biotin",
+    "acronym": null
+  },
+  "1185": {
+    "fda_id": 1185,
+    "number": "430",
+    "unit": "µg",
+    "short_label": "Vitamin K (phylloquinone)",
+    "full_label": "Vitamin K (phylloquinone)",
+    "local_name": "Vitamin_K_Phylloquinone",
+    "acronym": null
+  },
+  "1158": {
+    "fda_id": 1158,
+    "number": "394",
+    "unit": "mg_ATE",
+    "short_label": "Vitamin E",
+    "full_label": "Vitamin E",
+    "local_name": "Vitamin_E",
+    "acronym": null
+  },
+  "1007": {
+    "fda_id": 1007,
+    "number": "207",
+    "unit": "g",
+    "short_label": "Ash",
+    "full_label": "Ash",
+    "local_name": "Ash",
+    "acronym": null
+  },
+  "1051": {
+    "fda_id": 1051,
+    "number": "255",
+    "unit": "g",
+    "short_label": "Water",
+    "full_label": "Water",
+    "local_name": "Water",
+    "acronym": null
+  },
+  "1124": {
+    "fda_id": 1124,
+    "number": "340",
+    "unit": "IU",
+    "short_label": "Vitamin E (label entry primarily)",
+    "full_label": "Vitamin E (label entry primarily)",
+    "local_name": "Vitamin_E_Label_Entry_Primarily",
+    "acronym": null
+  },
+  "1072": {
+    "fda_id": 1072,
+    "number": "284",
+    "unit": "g",
+    "short_label": "Carbohydrate",
+    "full_label": "Carbohydrate, other",
+    "local_name": "Carbohydrate_Other",
+    "acronym": "other"
+  },
+  "1056": {
+    "fda_id": 1056,
+    "number": "261",
+    "unit": "g",
+    "short_label": "Sorbitol",
+    "full_label": "Sorbitol",
+    "local_name": "Sorbitol",
+    "acronym": null
+  },
+  "1057": {
+    "fda_id": 1057,
+    "number": "262",
+    "unit": "mg",
+    "short_label": "Caffeine",
+    "full_label": "Caffeine",
+    "local_name": "Caffeine",
+    "acronym": null
+  },
+  "1234": {
+    "fda_id": 1234,
+    "number": "529",
+    "unit": "g",
+    "short_label": "Taurine",
+    "full_label": "Taurine",
+    "local_name": "Taurine",
+    "acronym": null
+  },
+  "1404": {
+    "fda_id": 1404,
+    "number": "851",
+    "unit": "g",
+    "short_label": "PUFA 18:3 n-3 c",
+    "full_label": "PUFA 18:3 n-3 c,c,c (ALA)",
+    "local_name": "PUFA_18_3_N_C_ALA",
+    "acronym": "ALA"
+  },
+  "1011": {
+    "fda_id": 1011,
+    "number": "211",
+    "unit": "g",
+    "short_label": "Glucose",
+    "full_label": "Glucose",
+    "local_name": "Glucose",
+    "acronym": null
+  },
+  "1107": {
+    "fda_id": 1107,
+    "number": "321",
+    "unit": "µg",
+    "short_label": "Carotene",
+    "full_label": "Carotene, beta",
+    "local_name": "Carotene_Beta",
+    "acronym": "beta"
+  },
+  "1123": {
+    "fda_id": 1123,
+    "number": "338",
+    "unit": "µg",
+    "short_label": "Lutein + zeaxanthin",
+    "full_label": "Lutein + zeaxanthin",
+    "local_name": "Lutein_Zeaxanthin",
+    "acronym": null
+  },
+  "1013": {
+    "fda_id": 1013,
+    "number": "213",
+    "unit": "g",
+    "short_label": "Lactose",
+    "full_label": "Lactose",
+    "local_name": "Lactose",
+    "acronym": null
+  },
+  "1078": {
+    "fda_id": 1078,
+    "number": "290",
+    "unit": "g",
+    "short_label": "Xylitol",
+    "full_label": "Xylitol",
+    "local_name": "Xylitol",
+    "acronym": null
+  },
+  "1088": {
+    "fda_id": 1088,
+    "number": "302",
+    "unit": "mg",
+    "short_label": "Chlorine",
+    "full_label": "Chlorine, Cl",
+    "local_name": "Chlorine_Cl",
+    "acronym": "Cl"
+  },
+  "1096": {
+    "fda_id": 1096,
+    "number": "310",
+    "unit": "µg",
+    "short_label": "Chromium",
+    "full_label": "Chromium, Cr",
+    "local_name": "Chromium_Cr",
+    "acronym": "Cr"
+  },
+  "1102": {
+    "fda_id": 1102,
+    "number": "316",
+    "unit": "µg",
+    "short_label": "Molybdenum",
+    "full_label": "Molybdenum, Mo",
+    "local_name": "Molybdenum_Mo",
+    "acronym": "Mo"
+  },
+  "1180": {
+    "fda_id": 1180,
+    "number": "421",
+    "unit": "mg",
+    "short_label": "Choline",
+    "full_label": "Choline, total",
+    "local_name": "Choline_Total",
+    "acronym": "total"
+  },
+  "1112": {
+    "fda_id": 1112,
+    "number": "326",
+    "unit": "µg",
+    "short_label": "Vitamin D3 (cholecalciferol)",
+    "full_label": "Vitamin D3 (cholecalciferol)",
+    "local_name": "Vitamin_D3_Cholecalciferol",
+    "acronym": null
+  },
+  "1062": {
+    "fda_id": 1062,
+    "number": "268",
+    "unit": "kJ",
+    "short_label": "Energy",
+    "full_label": "Energy",
+    "local_name": "Energy",
+    "acronym": null
+  },
+  "1220": {
+    "fda_id": 1220,
+    "number": "511",
+    "unit": "g",
+    "short_label": "Arginine",
+    "full_label": "Arginine",
+    "local_name": "Arginine",
+    "acronym": null
+  },
+  "1009": {
+    "fda_id": 1009,
+    "number": "209",
+    "unit": "g",
+    "short_label": "Starch",
+    "full_label": "Starch",
+    "local_name": "Starch",
+    "acronym": null
+  },
+  "1181": {
+    "fda_id": 1181,
+    "number": "422",
+    "unit": "mg",
+    "short_label": "Inositol",
+    "full_label": "Inositol",
+    "local_name": "Inositol",
+    "acronym": null
+  },
+  "1210": {
+    "fda_id": 1210,
+    "number": "501",
+    "unit": "g",
+    "short_label": "Tryptophan",
+    "full_label": "Tryptophan",
+    "local_name": "Tryptophan",
+    "acronym": null
+  },
+  "1211": {
+    "fda_id": 1211,
+    "number": "502",
+    "unit": "g",
+    "short_label": "Threonine",
+    "full_label": "Threonine",
+    "local_name": "Threonine",
+    "acronym": null
+  },
+  "1212": {
+    "fda_id": 1212,
+    "number": "503",
+    "unit": "g",
+    "short_label": "Isoleucine",
+    "full_label": "Isoleucine",
+    "local_name": "Isoleucine",
+    "acronym": null
+  },
+  "1213": {
+    "fda_id": 1213,
+    "number": "504",
+    "unit": "g",
+    "short_label": "Leucine",
+    "full_label": "Leucine",
+    "local_name": "Leucine",
+    "acronym": null
+  },
+  "1214": {
+    "fda_id": 1214,
+    "number": "505",
+    "unit": "g",
+    "short_label": "Lysine",
+    "full_label": "Lysine",
+    "local_name": "Lysine",
+    "acronym": null
+  },
+  "1215": {
+    "fda_id": 1215,
+    "number": "506",
+    "unit": "g",
+    "short_label": "Methionine",
+    "full_label": "Methionine",
+    "local_name": "Methionine",
+    "acronym": null
+  },
+  "1216": {
+    "fda_id": 1216,
+    "number": "507",
+    "unit": "g",
+    "short_label": "Cystine",
+    "full_label": "Cystine",
+    "local_name": "Cystine",
+    "acronym": null
+  },
+  "1217": {
+    "fda_id": 1217,
+    "number": "508",
+    "unit": "g",
+    "short_label": "Phenylalanine",
+    "full_label": "Phenylalanine",
+    "local_name": "Phenylalanine",
+    "acronym": null
+  },
+  "1218": {
+    "fda_id": 1218,
+    "number": "509",
+    "unit": "g",
+    "short_label": "Tyrosine",
+    "full_label": "Tyrosine",
+    "local_name": "Tyrosine",
+    "acronym": null
+  },
+  "1219": {
+    "fda_id": 1219,
+    "number": "510",
+    "unit": "g",
+    "short_label": "Valine",
+    "full_label": "Valine",
+    "local_name": "Valine",
+    "acronym": null
+  },
+  "1221": {
+    "fda_id": 1221,
+    "number": "512",
+    "unit": "g",
+    "short_label": "Histidine",
+    "full_label": "Histidine",
+    "local_name": "Histidine",
+    "acronym": null
+  },
+  "1222": {
+    "fda_id": 1222,
+    "number": "513",
+    "unit": "g",
+    "short_label": "Alanine",
+    "full_label": "Alanine",
+    "local_name": "Alanine",
+    "acronym": null
+  },
+  "1223": {
+    "fda_id": 1223,
+    "number": "514",
+    "unit": "g",
+    "short_label": "Aspartic acid",
+    "full_label": "Aspartic acid",
+    "local_name": "Aspartic_Acid",
+    "acronym": null
+  },
+  "1224": {
+    "fda_id": 1224,
+    "number": "515",
+    "unit": "g",
+    "short_label": "Glutamic acid",
+    "full_label": "Glutamic acid",
+    "local_name": "Glutamic_Acid",
+    "acronym": null
+  },
+  "1225": {
+    "fda_id": 1225,
+    "number": "516",
+    "unit": "g",
+    "short_label": "Glycine",
+    "full_label": "Glycine",
+    "local_name": "Glycine",
+    "acronym": null
+  },
+  "1226": {
+    "fda_id": 1226,
+    "number": "517",
+    "unit": "g",
+    "short_label": "Proline",
+    "full_label": "Proline",
+    "local_name": "Proline",
+    "acronym": null
+  },
+  "1227": {
+    "fda_id": 1227,
+    "number": "518",
+    "unit": "g",
+    "short_label": "Serine",
+    "full_label": "Serine",
+    "local_name": "Serine",
+    "acronym": null
+  },
+  "1232": {
+    "fda_id": 1232,
+    "number": "526",
+    "unit": "g",
+    "short_label": "Cysteine",
+    "full_label": "Cysteine",
+    "local_name": "Cysteine",
+    "acronym": null
+  },
+  "1403": {
+    "fda_id": 1403,
+    "number": "806",
+    "unit": "g",
+    "short_label": "Inulin",
+    "full_label": "Inulin",
+    "local_name": "Inulin",
+    "acronym": null
+  },
+  "1190": {
+    "fda_id": 1190,
+    "number": "435",
+    "unit": "µg",
+    "short_label": "Folate",
+    "full_label": "Folate, DFE",
+    "local_name": "Folate_DFE",
+    "acronym": "DFE"
+  },
+  "1063": {
+    "fda_id": 1063,
+    "number": "269.3",
+    "unit": "g",
+    "short_label": "Sugars",
+    "full_label": "Sugars, Total",
+    "local_name": "Sugars_Total",
+    "acronym": "Total"
+  },
+  "1109": {
+    "fda_id": 1109,
+    "number": "323",
+    "unit": "mg",
+    "short_label": "Vitamin E (alpha-tocopherol)",
+    "full_label": "Vitamin E (alpha-tocopherol)",
+    "local_name": "Vitamin_E_Alpha_Tocopherol",
+    "acronym": null
+  },
+  "1263": {
+    "fda_id": 1263,
+    "number": "611",
+    "unit": "g",
+    "short_label": "SFA 12:0",
+    "full_label": "SFA 12:0",
+    "local_name": "SFA_12_0",
+    "acronym": null
+  },
+  "1012": {
+    "fda_id": 1012,
+    "number": "212",
+    "unit": "g",
+    "short_label": "Fructose",
+    "full_label": "Fructose",
+    "local_name": "Fructose",
+    "acronym": null
+  },
+  "1236": {
+    "fda_id": 1236,
+    "number": "549",
+    "unit": "g",
+    "short_label": "Sugars",
+    "full_label": "Sugars, intrinsic",
+    "local_name": "Sugars_Intrinsic",
+    "acronym": null
+  },
+  "1026": {
+    "fda_id": 1026,
+    "number": "230",
+    "unit": "mg",
+    "short_label": "Acetic acid",
+    "full_label": "Acetic acid",
+    "local_name": "Acetic_Acid",
+    "acronym": null
+  },
+  "1038": {
+    "fda_id": 1038,
+    "number": "242",
+    "unit": "mg",
+    "short_label": "Lactic acid",
+    "full_label": "Lactic acid",
+    "local_name": "Lactic_Acid",
+    "acronym": null
+  },
+  "1081": {
+    "fda_id": 1081,
+    "number": "294",
+    "unit": "g",
+    "short_label": "Ribose",
+    "full_label": "Ribose",
+    "local_name": "Ribose",
+    "acronym": null
+  },
+  "1261": {
+    "fda_id": 1261,
+    "number": "609",
+    "unit": "g",
+    "short_label": "SFA 8:0",
+    "full_label": "SFA 8:0",
+    "local_name": "SFA_8_0",
+    "acronym": null
+  },
+  "1262": {
+    "fda_id": 1262,
+    "number": "610",
+    "unit": "g",
+    "short_label": "SFA 10:0",
+    "full_label": "SFA 10:0",
+    "local_name": "SFA_10_0",
+    "acronym": null
+  },
+  "1269": {
+    "fda_id": 1269,
+    "number": "618",
+    "unit": "g",
+    "short_label": "PUFA 18:2",
+    "full_label": "PUFA 18:2",
+    "local_name": "PUFA_18_2",
+    "acronym": null
+  },
+  "1196": {
+    "fda_id": 1196,
+    "number": "452",
+    "unit": "mg",
+    "short_label": "Choline",
+    "full_label": "Choline, from phosphotidyl choline",
+    "local_name": "Choline",
+    "acronym": null
+  },
+  "1316": {
+    "fda_id": 1316,
+    "number": "675",
+    "unit": "g",
+    "short_label": "PUFA 18:2 n-6 c",
+    "full_label": "PUFA 18:2 n-6 c,c",
+    "local_name": "PUFA_18_2_N_6_C",
+    "acronym": "c"
+  },
+  "1368": {
+    "fda_id": 1368,
+    "number": "753",
+    "unit": "mg",
+    "short_label": "Epigallocatechin-3-gallate",
+    "full_label": "Epigallocatechin-3-gallate",
+    "local_name": "Epigallocatechin_3_Gallate",
+    "acronym": null
+  },
+  "1114": {
+    "fda_id": 1114,
+    "number": "328",
+    "unit": "µg",
+    "short_label": "Vitamin D (D2 + D3)",
+    "full_label": "Vitamin D (D2 + D3)",
+    "local_name": "Vitamin_D_D2_D3_D2_D3",
+    "acronym": null
+  },
+  "1018": {
+    "fda_id": 1018,
+    "number": "221",
+    "unit": "g",
+    "short_label": "Alcohol",
+    "full_label": "Alcohol, ethyl",
+    "local_name": "Alcohol_Ethyl",
+    "acronym": "ethyl"
+  },
+  "1233": {
+    "fda_id": 1233,
+    "number": "528",
+    "unit": "g",
+    "short_label": "Glutamine",
+    "full_label": "Glutamine",
+    "local_name": "Glutamine",
+    "acronym": null
+  },
+  "1068": {
+    "fda_id": 1068,
+    "number": "276",
+    "unit": "g",
+    "short_label": "Beta-glucans",
+    "full_label": "Beta-glucans",
+    "local_name": "Beta_Glucans",
+    "acronym": null
+  },
+  "1111": {
+    "fda_id": 1111,
+    "number": "325",
+    "unit": "µg",
+    "short_label": "Vitamin D2 (ergocalciferol)",
+    "full_label": "Vitamin D2 (ergocalciferol)",
+    "local_name": "Vitamin_D2_Ergocalciferol",
+    "acronym": null
+  },
+  "1105": {
+    "fda_id": 1105,
+    "number": "319",
+    "unit": "µg",
+    "short_label": "Retinol",
+    "full_label": "Retinol",
+    "local_name": "Retinol",
+    "acronym": null
+  },
+  "1099": {
+    "fda_id": 1099,
+    "number": "313",
+    "unit": "µg",
+    "short_label": "Fluoride",
+    "full_label": "Fluoride, F",
+    "local_name": "Fluoride_F",
+    "acronym": "F"
+  },
+  "1187": {
+    "fda_id": 1187,
+    "number": "432",
+    "unit": "µg",
+    "short_label": "Folate",
+    "full_label": "Folate, food",
+    "local_name": "Folate_Food",
+    "acronym": "food"
+  },
+  "1080": {
+    "fda_id": 1080,
+    "number": "292",
+    "unit": "g",
+    "short_label": "Lignin",
+    "full_label": "Lignin",
+    "local_name": "Lignin",
+    "acronym": null
+  },
+  "2067": {
+    "fda_id": 2067,
+    "number": "960",
+    "unit": "µg",
+    "short_label": "Vitamin A",
+    "full_label": "Vitamin A",
+    "local_name": "Vitamin_A",
+    "acronym": null
+  },
+  "2068": {
+    "fda_id": 2068,
+    "number": "959",
+    "unit": "mg",
+    "short_label": "Vitamin E",
+    "full_label": "Vitamin E",
+    "local_name": "Vitamin_E",
+    "acronym": null
+  },
+  "1149": {
+    "fda_id": 1149,
+    "number": "375",
+    "unit": "mg",
+    "short_label": "Salt",
+    "full_label": "Salt, NaCl",
+    "local_name": "Salt_Nacl",
+    "acronym": "NaCl"
+  },
+  "1106": {
+    "fda_id": 1106,
+    "number": "320",
+    "unit": "µg",
+    "short_label": "Vitamin A",
+    "full_label": "Vitamin A, RAE",
+    "local_name": "Vitamin_A_RAE",
+    "acronym": "RAE"
+  }
+}

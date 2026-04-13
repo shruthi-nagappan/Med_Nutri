@@ -1,0 +1,160 @@
+@prefix : <https://example.org/foodkg#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Calcium a :Nutrient ;
+    rdfs:label "Calcium"@en,
+        "Calcium, Ca"@en ;
+    vaem:acronym "Ca" ;
+    skos:prefLabel "Calcium" ;
+    :fda_id 1087 .
+
+:Carbohydrate a :Nutrient ;
+    rdfs:label "Carbohydrate"@en,
+        "Carbohydrate, by difference"@en ;
+    skos:prefLabel "Carbohydrate" ;
+    :fda_id 1005 .
+
+:Cholesterol a :Nutrient ;
+    rdfs:label "Cholesterol"@en ;
+    skos:prefLabel "Cholesterol" ;
+    :fda_id 1253 .
+
+:Energy a :Nutrient ;
+    rdfs:label "Energy"@en ;
+    skos:prefLabel "Energy" ;
+    :fda_id 1008 .
+
+:Fatty_Acids a :Nutrient ;
+    rdfs:label "Fatty acids"@en,
+        "Fatty acids, total monounsaturated"@en,
+        "Fatty acids, total polyunsaturated"@en,
+        "Fatty acids, total saturated"@en,
+        "Fatty acids, total trans"@en ;
+    skos:prefLabel "Fatty acids" ;
+    :fda_id 1257,
+        1258,
+        1292,
+        1293 .
+
+:Fiber a :Nutrient ;
+    rdfs:label "Fiber"@en,
+        "Fiber, insoluble"@en,
+        "Fiber, soluble"@en,
+        "Fiber, total dietary"@en ;
+    skos:prefLabel "Fiber" ;
+    :fda_id 1079,
+        1082,
+        1084 .
+
+:FoodItem a owl:Class ;
+    rdfs:label "Food Item"@en .
+
+:Iron a :Nutrient ;
+    rdfs:label "Iron"@en,
+        "Iron, Fe"@en ;
+    vaem:acronym "Fe" ;
+    skos:prefLabel "Iron" ;
+    :fda_id 1089 .
+
+:Magnesium a :Nutrient ;
+    rdfs:label "Magnesium"@en,
+        "Magnesium, Mg"@en ;
+    vaem:acronym "Mg" ;
+    skos:prefLabel "Magnesium" ;
+    :fda_id 1090 .
+
+:Niacin a :Nutrient ;
+    rdfs:label "Niacin"@en ;
+    skos:prefLabel "Niacin" ;
+    :fda_id 1167 .
+
+:Phosphorus a :Nutrient ;
+    rdfs:label "Phosphorus"@en,
+        "Phosphorus, P"@en ;
+    vaem:acronym "P" ;
+    skos:prefLabel "Phosphorus" ;
+    :fda_id 1091 .
+
+:Potassium a :Nutrient ;
+    rdfs:label "Potassium"@en,
+        "Potassium, K"@en ;
+    vaem:acronym "K" ;
+    skos:prefLabel "Potassium" ;
+    :fda_id 1092 .
+
+:Protein a :Nutrient ;
+    rdfs:label "Protein"@en ;
+    skos:prefLabel "Protein" ;
+    :fda_id 1003 .
+
+:Riboflavin a :Nutrient ;
+    rdfs:label "Riboflavin"@en ;
+    skos:prefLabel "Riboflavin" ;
+    :fda_id 1166 .
+
+:Sodium a :Nutrient ;
+    rdfs:label "Sodium"@en,
+        "Sodium, Na"@en ;
+    vaem:acronym "Na" ;
+    skos:prefLabel "Sodium" ;
+    :fda_id 1093 .
+
+:Sugars a :Nutrient ;
+    rdfs:label "Sugars"@en,
+        "Sugars, added"@en ;
+    vaem:acronym "added" ;
+    skos:prefLabel "Sugars" ;
+    :fda_id 1235 .
+
+:Thiamin a :Nutrient ;
+    rdfs:label "Thiamin"@en ;
+    skos:prefLabel "Thiamin" ;
+    :fda_id 1165 .
+
+:Total_Lipid a :Nutrient ;
+    rdfs:label "Total lipid (fat)"@en ;
+    vaem:acronym "fat" ;
+    skos:prefLabel "Total lipid (fat)" ;
+    :fda_id 1004 .
+
+:Total_Sugar_Alcohols a :Nutrient ;
+    rdfs:label "Total sugar alcohols"@en ;
+    skos:prefLabel "Total sugar alcohols" ;
+    :fda_id 1086 .
+
+:Total_Sugars a :Nutrient ;
+    rdfs:label "Total Sugars"@en ;
+    skos:prefLabel "Total Sugars" ;
+    :fda_id 2000 .
+
+:Vitamin_A a :Nutrient ;
+    rdfs:label "Vitamin A"@en,
+        "Vitamin A, IU"@en ;
+    vaem:acronym "IU" ;
+    skos:prefLabel "Vitamin A" ;
+    :fda_id 1104 .
+
+:Vitamin_B_6 a :Nutrient ;
+    rdfs:label "Vitamin B-6"@en ;
+    skos:prefLabel "Vitamin B-6" ;
+    :fda_id 1175 .
+
+:Vitamin_C a :Nutrient ;
+    rdfs:label "Vitamin C"@en,
+        "Vitamin C, total ascorbic acid"@en ;
+    skos:prefLabel "Vitamin C" ;
+    :fda_id 1162 .
+
+:Vitamin_D a :Nutrient ;
+    rdfs:label "Vitamin D (D2 + D3)"@en,
+        "Vitamin D (D2 + D3), International Units"@en ;
+    skos:prefLabel "Vitamin D (D2 + D3)" ;
+    :fda_id 1110 .
+
+:Nutrient a owl:Class ;
+    rdfs:label "Nutrient"@en .
+

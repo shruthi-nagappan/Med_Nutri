@@ -1,0 +1,254 @@
+{
+  "1003": {
+    "fda_id": 1003,
+    "number": "203",
+    "unit": "g",
+    "short_label": "Protein",
+    "full_label": "Protein",
+    "local_name": "Protein",
+    "acronym": null
+  },
+  "1004": {
+    "fda_id": 1004,
+    "number": "204",
+    "unit": "g",
+    "short_label": "Total lipid (fat)",
+    "full_label": "Total lipid (fat)",
+    "local_name": "Total_Lipid",
+    "acronym": "fat"
+  },
+  "1005": {
+    "fda_id": 1005,
+    "number": "205",
+    "unit": "g",
+    "short_label": "Carbohydrate",
+    "full_label": "Carbohydrate, by difference",
+    "local_name": "Carbohydrate",
+    "acronym": null
+  },
+  "1008": {
+    "fda_id": 1008,
+    "number": "208",
+    "unit": "kcal",
+    "short_label": "Energy",
+    "full_label": "Energy",
+    "local_name": "Energy",
+    "acronym": null
+  },
+  "2000": {
+    "fda_id": 2000,
+    "number": "269",
+    "unit": "g",
+    "short_label": "Total Sugars",
+    "full_label": "Total Sugars",
+    "local_name": "Total_Sugars",
+    "acronym": null
+  },
+  "1079": {
+    "fda_id": 1079,
+    "number": "291",
+    "unit": "g",
+    "short_label": "Fiber",
+    "full_label": "Fiber, total dietary",
+    "local_name": "Fiber",
+    "acronym": null
+  },
+  "1087": {
+    "fda_id": 1087,
+    "number": "301",
+    "unit": "mg",
+    "short_label": "Calcium",
+    "full_label": "Calcium, Ca",
+    "local_name": "Calcium",
+    "acronym": "Ca"
+  },
+  "1089": {
+    "fda_id": 1089,
+    "number": "303",
+    "unit": "mg",
+    "short_label": "Iron",
+    "full_label": "Iron, Fe",
+    "local_name": "Iron",
+    "acronym": "Fe"
+  },
+  "1093": {
+    "fda_id": 1093,
+    "number": "307",
+    "unit": "mg",
+    "short_label": "Sodium",
+    "full_label": "Sodium, Na",
+    "local_name": "Sodium",
+    "acronym": "Na"
+  },
+  "1104": {
+    "fda_id": 1104,
+    "number": "318",
+    "unit": "IU",
+    "short_label": "Vitamin A",
+    "full_label": "Vitamin A, IU",
+    "local_name": "Vitamin_A",
+    "acronym": "IU"
+  },
+  "1162": {
+    "fda_id": 1162,
+    "number": "401",
+    "unit": "mg",
+    "short_label": "Vitamin C",
+    "full_label": "Vitamin C, total ascorbic acid",
+    "local_name": "Vitamin_C",
+    "acronym": null
+  },
+  "1253": {
+    "fda_id": 1253,
+    "number": "601",
+    "unit": "mg",
+    "short_label": "Cholesterol",
+    "full_label": "Cholesterol",
+    "local_name": "Cholesterol",
+    "acronym": null
+  },
+  "1257": {
+    "fda_id": 1257,
+    "number": "605",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total trans",
+    "local_name": "Fatty_Acids",
+    "acronym": null
+  },
+  "1258": {
+    "fda_id": 1258,
+    "number": "606",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total saturated",
+    "local_name": "Fatty_Acids",
+    "acronym": null
+  },
+  "1292": {
+    "fda_id": 1292,
+    "number": "645",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total monounsaturated",
+    "local_name": "Fatty_Acids",
+    "acronym": null
+  },
+  "1293": {
+    "fda_id": 1293,
+    "number": "646",
+    "unit": "g",
+    "short_label": "Fatty acids",
+    "full_label": "Fatty acids, total polyunsaturated",
+    "local_name": "Fatty_Acids",
+    "acronym": null
+  },
+  "1092": {
+    "fda_id": 1092,
+    "number": "306",
+    "unit": "mg",
+    "short_label": "Potassium",
+    "full_label": "Potassium, K",
+    "local_name": "Potassium",
+    "acronym": "K"
+  },
+  "1110": {
+    "fda_id": 1110,
+    "number": "324",
+    "unit": "IU",
+    "short_label": "Vitamin D (D2 + D3)",
+    "full_label": "Vitamin D (D2 + D3), International Units",
+    "local_name": "Vitamin_D",
+    "acronym": null
+  },
+  "1235": {
+    "fda_id": 1235,
+    "number": "539",
+    "unit": "g",
+    "short_label": "Sugars",
+    "full_label": "Sugars, added",
+    "local_name": "Sugars",
+    "acronym": "added"
+  },
+  "1090": {
+    "fda_id": 1090,
+    "number": "304",
+    "unit": "mg",
+    "short_label": "Magnesium",
+    "full_label": "Magnesium, Mg",
+    "local_name": "Magnesium",
+    "acronym": "Mg"
+  },
+  "1091": {
+    "fda_id": 1091,
+    "number": "305",
+    "unit": "mg",
+    "short_label": "Phosphorus",
+    "full_label": "Phosphorus, P",
+    "local_name": "Phosphorus",
+    "acronym": "P"
+  },
+  "1082": {
+    "fda_id": 1082,
+    "number": "295",
+    "unit": "g",
+    "short_label": "Fiber",
+    "full_label": "Fiber, soluble",
+    "local_name": "Fiber",
+    "acronym": null
+  },
+  "1084": {
+    "fda_id": 1084,
+    "number": "297",
+    "unit": "g",
+    "short_label": "Fiber",
+    "full_label": "Fiber, insoluble",
+    "local_name": "Fiber",
+    "acronym": null
+  },
+  "1165": {
+    "fda_id": 1165,
+    "number": "404",
+    "unit": "mg",
+    "short_label": "Thiamin",
+    "full_label": "Thiamin",
+    "local_name": "Thiamin",
+    "acronym": null
+  },
+  "1167": {
+    "fda_id": 1167,
+    "number": "406",
+    "unit": "mg",
+    "short_label": "Niacin",
+    "full_label": "Niacin",
+    "local_name": "Niacin",
+    "acronym": null
+  },
+  "1086": {
+    "fda_id": 1086,
+    "number": "299",
+    "unit": "g",
+    "short_label": "Total sugar alcohols",
+    "full_label": "Total sugar alcohols",
+    "local_name": "Total_Sugar_Alcohols",
+    "acronym": null
+  },
+  "1166": {
+    "fda_id": 1166,
+    "number": "405",
+    "unit": "mg",
+    "short_label": "Riboflavin",
+    "full_label": "Riboflavin",
+    "local_name": "Riboflavin",
+    "acronym": null
+  },
+  "1175": {
+    "fda_id": 1175,
+    "number": "415",
+    "unit": "mg",
+    "short_label": "Vitamin B-6",
+    "full_label": "Vitamin B-6",
+    "local_name": "Vitamin_B_6",
+    "acronym": null
+  }
+}

@@ -1,0 +1,12 @@
+
+============================================================
+[S01] How much protein is in chicken breast?
+============================================================
+
+  Path A [9.644s] | SPARQL ok=True rows=10
+  # Protein Content in Chicken Breast
+
+Based on the knowledge graph data, the protein content in chicken breast varies depending on the specific product and preparation method:
+
+- **Lowest:** 11.8-11.9g (breaded nuggets and buffalo-style glazed strips)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 10408.87it/s]
